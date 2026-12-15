@@ -1,90 +1,13 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import CtaBand from '../components/CtaBand.astro';
-import { pageMeta, services } from '../data/site';
-
-const meta = pageMeta.services;
+import '../styles/premium.css';
 ---
-
-<BaseLayout title={meta.title} description={meta.description}>
-  <section class="page-hero">
-    <div class="container page-hero__grid">
-      <div>
-        <h1>Clinical data services, end to end.</h1>
-        <p class="page-hero__lede">
-          SevenHills delivers specialist services across the same eight stages as the platform,
-          from CRF design and EDC build through biostatistics, SAS programming, and final
-          reporting.
-        </p>
-      </div>
-      <aside class="page-hero__aside">
-        <strong>How the services fit</strong>
-        <ul>
-          <li>Eight areas across one clinical data lifecycle</li>
-          <li>Scoped to the study or program</li>
-          <li>Delivered by the team building the platform</li>
-          <li>Based in Ontario, Canada</li>
-        </ul>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section section--tight">
-    <div class="container">
-      <div class="chips" aria-label="Service areas">
-        {
-          services.map((service) => (
-            <a class="chip" href={`#service-${service.number}`}>
-              <span>{service.number}</span>
-              {service.name}
-            </a>
-          ))
-        }
-      </div>
-    </div>
-  </section>
-
-  <div class="container">
-    {
-      services.map((service) => (
-        <article class="service" id={`service-${service.number}`}>
-          <div class="service__grid">
-            <div class="service__aside">
-              <span class="service__num">Service {service.number}</span>
-              <h2>{service.name}</h2>
-            </div>
-            <div class="service__body">
-              <p class="service__what">{service.what}</p>
-              <div class="service__block">
-                <h3>What we do</h3>
-                <ul class="bullets">
-                  {service.actions.map((action) => (
-                    <li>{action}</li>
-                  ))}
-                </ul>
-              </div>
-              <div class="service__block">
-                <h3>Key deliverables</h3>
-                <div class="deliverables">
-                  <ul>
-                    {service.deliverables.map((deliverable) => (
-                      <li>{deliverable}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </article>
-      ))
-    }
-  </div>
-
-  <CtaBand
-    title="Start with the stage that needs attention."
-    text="Tell us which part of the clinical data lifecycle is creating the most friction, and we will respond with a focused next step."
-    primaryLabel="Contact SevenHills"
-    secondaryLabel="Explore the platform"
-    secondaryHref="/platform/"
-  />
-</BaseLayout>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services | SevenHills Clinical Data Management and Pharma Technology</title><meta name="description" content="SevenHills CDM services: study build, data cleaning, coding, safety reconciliation, TMF, biostatistics, TLF, reporting, migration, and conversion.">
+<meta property="og:title" content="Services | SevenHills"><meta property="og:description" content="SevenHills CDM services: study build, data cleaning, coding, safety reconciliation, TMF, biostatistics, TLF, reporting, migration, and conversion."><meta property="og:type" content="website"><meta property="og:image" content="https://shcdata.ca/premium-og.svg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://shcdata.ca/services/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head><body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="brand" href="/"><span class="mark">7H</span><span><b>SevenHills</b><small>Clinical Data Management &amp; Pharma Technology</small></span></a><nav aria-label="Main"><a href="/">Home</a><a href="/platform/">Platform</a><a href="/services/" aria-current="page">Services</a><a href="/switch-over/">Switch-Over</a><a href="/raw-data/">Raw Data</a><a href="/quality/">Quality</a><a href="/pilot/">Pilot</a><a href="/about/">About</a><a href="/careers/">Careers</a><a href="/contact/">Contact</a></nav></div></header>
+<main id="main"><div class="hero"><div class="wrap"><p class="eyebrow">Designed for global clinical trials</p><h1>Services sponsors can buy as outcomes.</h1><p class="lead">Clean data, controlled lock, analysis datasets, and report-ready outputs, delivered by segregated department teams on our own integrated platform.</p><p class="own-badge">Global CDM services, delivered on our own product</p></div></div><section class=""><div class="wrap"><div class="grid"><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><h3>Clinical data management</h3><p>CRF and EDC build, edit checks, cleaning, query lifecycle, external data reconciliation, database lock and unlock governance.</p></article><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Medical coding</h3><p>Coding queue, auto-encode suggestions, up-version impact. MedDRA and WHODrug content is licensed and imported under licence.</p></article><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"/></svg></div><h3>Safety reconciliation</h3><p>AE and SAE reconciliation between EDC and safety, expedited clocks, E2B style export for gateway review.</p></article><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM14 2v6h6M9 13h6M9 17h6"/></svg></div><h3>TMF and study operations</h3><p>TMF completeness, CTMS, monitoring support, regulatory document tracking, inspection readiness pack.</p></article><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Biostatistics and programming</h3><p>SDTM, ADaM, TLF shells, independent QC, generated R program, SAS program export for licensed SAS.</p></article><article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></div><h3>Migration and conversion</h3><p>Any-stage switch-over, raw data conversion, sponsor linkage through quarantine, reconciliation, and dual checks.</p></article></div></div></section><section><div class="wrap"><article class="card own-panel"><h2>Why owning the platform matters</h2><p>Because SevenHills owns the core CDM platform, study setup, access rules, quality checks, migration, conversion, and reporting controls can be governed in one place by the team delivering the work. Sponsors gain one accountable partner instead of separate software and service hand-offs. Sponsor systems can still link securely, and licensed dictionaries or SAS are used under their own licences where required.</p></article></div></section><section class="band"><div class="wrap"><h2>How a project runs</h2><div class="timeline"><div class="tstep"><i>1</i><h3>Scope and pilot</h3><p>Synthetic pilot, success criteria, exit and export terms agreed.</p></div><div class="tstep"><i>2</i><h3>Build and train</h3><p>Study setup, access matrix, SOP training, sandbox practice.</p></div><div class="tstep"><i>3</i><h3>Clean and control</h3><p>Queries, coding, reconciliation, RBQM, accuracy dashboard.</p></div><div class="tstep"><i>4</i><h3>Lock and deliver</h3><p>Dual checks, lock sign-off, datasets, TLFs, CSR support, archive.</p></div></div></div></section><section><div class="wrap"><p class="notice"><strong>Readiness:</strong> Our platform is in controlled development and pilot preparation, with 669 automated tests. Real study use follows validation, security, privacy, and sponsor approval gates.</p></div></section></main>
+<footer><div class="wrap foot"><div><p><strong>SevenHills</strong><br>Clinical Data Management &amp; Pharma Technology</p><p>CDM projects and services, powered by our own integrated platform.</p><p class="foot-line"><strong>Designed for global clinical trials.</strong><span>Our product. Our control.</span></p></div>
+<div><p><strong>Explore</strong></p><p><a href="/services/">Services</a><br><a href="/platform/">Platform</a><br><a href="/pilot/">Synthetic pilot</a><br><a href="/careers/">Careers</a></p></div>
+<div><p><strong>Contact</strong></p><p>Scarborough, Ontario, Canada<br><a href="mailto:info@shcdata.ca">info@shcdata.ca</a></p><p><a href="/privacy/">Privacy Policy</a> | <a href="/terms/">Terms of Use</a></p></div></div>
+<div class="wrap"><p>© 2026 SEVENHILLS CONSULTANCY SERVICES INCORPORATED. All rights reserved.</p></div></footer></body></html>

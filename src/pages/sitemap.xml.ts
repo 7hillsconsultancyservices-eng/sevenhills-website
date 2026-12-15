@@ -4,9 +4,15 @@ const pages = [
   { path: '/', priority: '1.0' },
   { path: '/platform/', priority: '0.9' },
   { path: '/services/', priority: '0.9' },
+  { path: '/switch-over/', priority: '0.8' },
+  { path: '/raw-data/', priority: '0.8' },
+  { path: '/quality/', priority: '0.8' },
+  { path: '/pilot/', priority: '0.8' },
   { path: '/about/', priority: '0.7' },
   { path: '/careers/', priority: '0.6' },
   { path: '/contact/', priority: '0.7' },
+  { path: '/privacy/', priority: '0.3' },
+  { path: '/terms/', priority: '0.3' },
 ];
 
 export const GET: APIRoute = ({ site }) => {
