@@ -68,3 +68,15 @@ footer{background:linear-gradient(180deg,#07182B,#040D18);color:#D8D2C4;border-t
 footer a{color:#FFFDF8}.foot-line span{color:var(--gold-light)}
 .own-badge{border-color:rgba(216,192,141,.55);background:rgba(185,151,91,.12)}
 .own-badge:before{background:var(--gold-light);box-shadow:0 0 0 5px rgba(185,151,91,.18)}
+
+/* Four-pillar homepage preview */
+.pillars-section{padding:64px 0 8px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}
+.pillar{display:flex;flex-direction:column;border-top:3px solid var(--gold)}
+.pillar-num{font-size:13px;font-weight:900;letter-spacing:.18em;color:#8A6D35;margin-bottom:14px}
+.pillar h3{font-size:21px;line-height:1.25}
+.pillar p{flex:1}
+.pillar a{margin-top:20px;font-weight:800;text-decoration:none}
+.pillar a:after{content:" \2192"}
+@media(max-width:1020px){.pillars{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.pillars{grid-template-columns:1fr}.pillars-section{padding:48px 0 0}}
