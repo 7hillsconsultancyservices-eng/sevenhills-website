@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SevenHills">
-  <rect width="64" height="64" rx="12" fill="#0f766e"/>
-  <path d="M8 46L20 26L27 36L36 16L46 30L52 22L58 46H8Z" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SevenHills">
+  <rect width="120" height="120" rx="26" fill="#07182B"/>
+  <path d="M18 72a42 42 0 0 1 84 0" fill="none" stroke="#B9975B" stroke-width="5" stroke-linecap="round"/>
+  <rect x="18" y="72" width="8" height="24" rx="4" fill="#FAF7F0"/>
+  <rect x="31" y="60" width="8" height="36" rx="4" fill="#3A9298"/>
+  <rect x="44" y="50" width="8" height="46" rx="4" fill="#FAF7F0"/>
+  <rect x="57" y="42" width="8" height="54" rx="4" fill="#B9975B"/>
+  <rect x="70" y="50" width="8" height="46" rx="4" fill="#FAF7F0"/>
+  <rect x="83" y="60" width="8" height="36" rx="4" fill="#3A9298"/>
+  <rect x="96" y="72" width="8" height="24" rx="4" fill="#FAF7F0"/>
 </svg>
